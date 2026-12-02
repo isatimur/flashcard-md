@@ -39,7 +39,7 @@ npx skills add isatimur/flashcard-md
 Command line (Node 20 or newer):
 
 ```bash
-npx flashcard-md render notes.md --out cards.html
+npx github:isatimur/flashcard-md render notes.md --out cards.html
 ```
 
 ## Ask your agent
