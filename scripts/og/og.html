@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flashcards social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=JetBrains+Mono:wght@600&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    position: relative; color: #eef6f1; font-family: "Archivo", "Arial Black", sans-serif;
+    background-color: #164536;
+    background-image:
+      linear-gradient(rgba(222,255,236,.2) 1px, transparent 1px), linear-gradient(90deg, rgba(222,255,236,.2) 1px, transparent 1px),
+      linear-gradient(rgba(222,255,236,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(222,255,236,.09) 1px, transparent 1px);
+    background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+    background-position: -1px -1px;
+  }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 30px; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 600 24px/1 "JetBrains Mono", ui-monospace, monospace; color: #f5d43a; letter-spacing: .04em; }
+  h1 { font-weight: 800; font-stretch: 120%; font-size: 92px; line-height: .94; letter-spacing: -.035em; }
+  h1 em { font-style: normal; background: #f5d43a; color: #10201b; padding: 0 .1em; }
+  p { font-size: 29px; line-height: 1.28; color: #cfe1d8; font-weight: 500; max-width: 540px; }
+  img { position: absolute; box-shadow: 0 2px 3px rgba(0,0,0,.25), 0 24px 50px rgba(0,0,0,.4); }
+  .a { width: 400px; left: 690px; top: 52px; transform: rotate(-5deg); }
+  .b { width: 190px; left: 1040px; top: 40px; transform: rotate(5deg); }
+  .c { width: 360px; left: 720px; top: 330px; transform: rotate(3deg); }
+  .d { width: 220px; left: 1010px; top: 300px; transform: rotate(-4deg); }
+  .ruler { position: absolute; left: 0; right: 0; bottom: 0; height: 22px; background: #f5d43a repeating-linear-gradient(90deg, #10201b 0 1px, transparent 1px 12px) bottom / 100% 7px no-repeat; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">flashcard-md · agent skill</div>
+    <h1>Notes in. <em>Cards</em> out.</h1>
+    <p>Double-sided study cards you print, cut and learn from.</p>
+  </div>
+  <img class="a" src="../../site/shots/index-back.jpg" alt="">
+  <img class="c" src="../../site/shots/chalk-front.jpg" alt="">
+  <img class="b" src="../../site/shots/kanso-front.jpg" alt="">
+  <img class="d" src="../../site/shots/picture-front.jpg" alt="">
+  <div class="ruler"></div>
+</body>
+</html>

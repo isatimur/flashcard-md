@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "flashcard-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn your notes into double-sided study cards you print, cut and learn from. Install via /plugin marketplace add isatimur/flashcard-md or npx skills add isatimur/flashcard-md.",
+  "plugins": [
+    {
+      "name": "flashcard-md",
+      "source": "./",
+      "description": "flashcard-md skill: notes → deck → validate → theme previews → double-sided print sheets, a study page and an Anki file.",
+      "homepage": "https://isatimur.github.io/flashcard-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

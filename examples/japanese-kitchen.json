@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "Japanese in the kitchen",
+  "subtitle": "台所の言葉 · Kenji's cooking club",
+  "theme": "kanso",
+  "size": "a7",
+  "lang": "ja",
+  "cards": [
+    { "front": "包丁", "back": "kitchen knife", "note": "ほうちょう · hōchō", "tags": ["tools"] },
+    { "front": "箸", "back": "chopsticks", "note": "はし · hashi", "tags": ["tools"] },
+    { "front": "鍋", "back": "pot, cooking pan", "note": "なべ · nabe", "tags": ["tools"] },
+    { "front": "茶碗", "back": "rice bowl", "note": "ちゃわん · chawan", "tags": ["tools"] },
+    { "front": "醤油", "back": "soy sauce", "note": "しょうゆ · shōyu", "tags": ["pantry"] },
+    { "front": "味噌", "back": "miso", "note": "みそ · miso", "tags": ["pantry"] },
+    { "front": "塩", "back": "salt", "note": "しお · shio", "tags": ["pantry"] },
+    { "front": "砂糖", "back": "sugar", "note": "さとう · satō", "tags": ["pantry"] },
+    { "front": "米", "back": "uncooked rice", "note": "こめ · kome", "hint": "after cooking: ご飯", "tags": ["food"] },
+    { "front": "魚", "back": "fish", "note": "さかな · sakana", "tags": ["food"] },
+    { "front": "切る", "back": "to cut", "note": "きる · kiru", "tags": ["verbs"] },
+    { "front": "焼く", "back": "to grill, to bake", "note": "やく · yaku", "tags": ["verbs"] }
+  ]
+}

@@ -1,0 +1,15 @@
+#separator:tab
+#html:true
+#notetype column:1
+#deck:Medical terms: roots and signs
+#tags column:4
+Basic	cardi-	heart<br><small>cardiology, cardiac</small>	roots
+Basic	hepat-	liver<br><small>hepatitis, hepatic</small>	roots
+Basic	nephr-	kidney<br><small>nephrology, nephron</small>	roots
+Basic	-itis	inflammation<br><small>tonsillitis, arthritis</small>	suffixes
+Basic	-ectomy	surgical removal<br><small>appendectomy</small>	suffixes
+Basic	brady-	slow<br><small>bradycardia: a slow heart rate</small>	prefixes
+Basic	tachy-	fast<br><small>tachycardia: a fast heart rate</small>	prefixes
+Basic	dyspnoea<br><small>dys- + pnoea</small>	difficult or laboured breathing	signs
+Basic	cyanosis	a blue tint to the skin or lips<br><small>A sign of low oxygen in the blood.</small>	signs
+Basic	oedema	swelling from fluid in the tissues	signs

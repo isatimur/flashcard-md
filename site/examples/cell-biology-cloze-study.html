@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="flashcard-md">
+<title>The cell, in gaps · study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Kalam:wght@400;700&amp;display=swap">
+<style>
+:root{--cw:88.9mm;--ch:50.8mm;--k:1}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cdd1d6;color:#1b1e24;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:12px 20px;background:#14171c;color:#e9ebef;font-size:14px;line-height:1.4}
+.bar b{font-weight:600}
+.bar span{color:#a8afbb}
+.bar button{margin-inline-start:auto;font:600 14px/1 system-ui,sans-serif;background:#ffe14d;color:#14171c;border:0;border-radius:6px;padding:9px 16px;cursor:pointer}
+.bar button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sheets{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 16px 64px}
+.sheet{position:relative;flex:none;width:var(--sw);height:var(--sh);background:#fff;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12),0 16px 40px rgba(0,0,0,.16)}
+.cut{position:absolute;background:#1b1e24}
+.fold{position:absolute;top:0;bottom:0;width:0;border-inline-start:.3mm dashed #8a909a}
+@media screen{.sheet .face{outline:1px solid rgba(20,24,30,.14);outline-offset:-1px}}
+.sheet-label{position:absolute;left:0;right:0;bottom:4.6mm;text-align:center;font:500 2.3mm/1.4 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#6b717c;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12mm}
+.previews{display:flex;flex-wrap:wrap;gap:40px 48px;justify-content:center;align-items:flex-start;padding:36px 20px 64px}
+.preview{display:flex;flex-direction:column;gap:14px;align-items:center}
+.preview .pair{display:flex;flex-direction:column;gap:14px}
+.preview .face{position:relative;box-shadow:0 1px 2px rgba(0,0,0,.1),0 10px 26px rgba(0,0,0,.16)}
+.preview figcaption{font:500 15px/1.35 system-ui,sans-serif;color:#1b1e24;text-align:center;max-width:var(--cw)}
+.preview figcaption b{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.preview figcaption span{display:block;color:#4d535e;font-weight:400;font-size:13.5px}
+@media screen and (max-width:860px){.sheets{zoom:.46}.previews{zoom:.7}}
+@media print{
+  body{background:none}
+  .bar{display:none}
+  .sheets{display:block;padding:0}
+  .sheet{box-shadow:none;break-after:page}
+  .sheet:last-child{break-after:auto}
+}
+
+.face{position:absolute;width:var(--cw);height:var(--ch);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * 9pt);line-height:1.25;overflow-wrap:anywhere;text-rendering:optimizeLegibility}
+.face-top{flex:none;display:flex;justify-content:space-between;align-items:flex-start;gap:.6em;min-width:0}
+.face-tags{display:flex;flex-wrap:wrap;gap:.4em;min-width:0;overflow:hidden;max-height:1.9em}
+.face-num{flex:none;font-variant-numeric:tabular-nums;margin-inline-start:auto}
+.face-ref{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.face-body{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.face-fit{max-width:100%;text-align:center;font-size:calc(var(--scale, 1) * 1em)}
+.face-fit>*{text-align:match-parent}
+.face-img{display:block;margin:0 auto .35em;max-width:100%;height:4.6em;object-fit:contain}
+.img-only .face-img{height:8em;margin:0 auto}
+.face-foot{flex:none;min-width:0}
+.face sup,.face sub{font-size:.66em;line-height:0}
+.face mark{color:inherit}
+
+
+.theme-index{background:#fdfdfb;color:#1d2433;font-family:"Courier Prime","Courier New","Noto Naskh Arabic","Klee One","Noto Sans JP",ui-monospace,monospace;padding:calc(var(--k)*3.2mm) calc(var(--k)*4.4mm) calc(var(--k)*3.4mm)}
+.theme-index .face-top{height:calc(var(--k)*6.4mm);align-items:center;border-bottom:calc(var(--k)*.45mm) solid #d8433f;margin:0 calc(var(--k)*-4.4mm);padding:0 calc(var(--k)*4.4mm)}
+.theme-index .face-tags{gap:.7em}
+.theme-index .face-tag{font-size:.78em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#d8433f}
+.theme-index .face-num{font-size:.8em;color:#7d8597}
+.theme-index .face-num::before{content:"№ ";letter-spacing:0}
+.theme-index .face-body{padding:calc(var(--k)*1.5mm) 0}
+.theme-index .face-text{font-weight:700;font-size:1.75em;line-height:1.16;letter-spacing:-.01em}
+.theme-index .face-img{border:calc(var(--k)*.3mm) solid #1d2433;background:#fff;padding:.15em}
+.theme-index .face-foot{text-align:center;font-style:italic;font-size:.86em;color:#5b6375}
+.theme-index .face-hint::before{content:"hint · ";font-style:normal;color:#d8433f}
+.theme-index .cloze-gap{display:inline-block;min-width:3.2em;border-bottom:calc(var(--k)*.45mm) solid #d8433f;color:#d8433f;font-weight:400}
+.theme-index.face-back{background-color:#fdfdfb;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--k)*6.1mm - .28mm),#b9d0ea calc(var(--k)*6.1mm - .28mm),#b9d0ea calc(var(--k)*6.1mm));background-position:0 calc(var(--k)*9.6mm - .28mm)}
+.theme-index.face-back .face-top{background:#fdfdfb}
+.theme-index .face-ref{font-size:.8em;color:#7d8597}
+.theme-index.face-back .face-fit{font-family:"Kalam","Noto Naskh Arabic","Klee One","Noto Sans JP","Comic Sans MS",cursive;color:#1d3c8f}
+.theme-index.face-back .face-text{font-weight:400;font-size:1.95em;line-height:1.22;letter-spacing:0}
+.theme-index.face-back.is-cloze .face-text{font-family:"Courier Prime","Courier New","Noto Naskh Arabic","Klee One",monospace;color:#1d2433;font-size:1.6em}
+.theme-index .face-note{margin-top:.45em;font-size:1.02em;line-height:1.3;color:#4a5f99}
+.theme-index mark.cloze{color:#1d2433;background:linear-gradient(100deg,rgba(255,229,77,0) 0,rgba(255,229,77,.95) 4%,rgba(255,236,110,.85) 94%,rgba(255,229,77,0) 100%);padding:0 .12em;border-radius:.15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+
+body.study{min-height:100vh;background:radial-gradient(120% 80% at 50% 0%,#2a2e36 0%,#17191e 62%) fixed,#17191e;color:#eceef2;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column}
+.s-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 28px;padding:22px clamp(16px,4vw,40px) 0;max-width:1100px;width:100%;margin:0 auto}
+.s-kicker{font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#ffe14d}
+.s-head h1{font-size:clamp(20px,3vw,28px);line-height:1.15;font-weight:650;margin-top:8px;max-width:30ch}
+.s-sub{font-size:14px;color:#a3aab6;margin-top:6px}
+.s-progress{min-width:min(320px,100%);flex:0 1 320px}
+.s-count{font-size:14px;color:#b9bfca;font-variant-numeric:tabular-nums}
+.s-bar{height:6px;border-radius:6px;background:#30343d;margin-top:8px;overflow:hidden}
+.s-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3ddc97,#ffe14d);border-radius:6px;transition:width .3s}
+.s-main{flex:1;display:flex;flex-direction:column;align-items:center;gap:22px;padding:28px 16px 36px}
+.s-stage{perspective:1600px;display:grid;place-items:center;min-height:40vh}
+.s-card{display:block;cursor:pointer;border-radius:4px;outline-offset:6px;zoom:var(--z,1)}
+.s-card:focus-visible{outline:3px solid #ffe14d}
+.s-flip{position:relative;width:var(--cw);height:var(--ch);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,.7,.2,1)}
+.s-flip.is-flipped{transform:rotateY(180deg)}
+.s-flip.no-anim{transition:none}
+.s-flip .face{left:0;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45);border-radius:2px}
+.s-flip .face-back{transform:rotateY(180deg)}
+.s-known-badge{position:absolute;z-index:3;top:-12px;inset-inline-end:-12px;background:#3ddc97;color:#0d2b1f;font:700 12px/1 system-ui,sans-serif;padding:7px 10px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.3);transform:translateZ(1px)}
+.s-done{text-align:center;max-width:36ch;font-size:18px;line-height:1.5;padding:40px 0}
+.s-done b{display:block;font-size:28px;margin-bottom:8px;color:#ffe14d}
+.s-controls,.s-tools{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.s-btn{font:600 15px/1 system-ui,sans-serif;color:#eceef2;background:#2a2e36;border:1px solid #3b404b;border-radius:10px;padding:12px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.s-btn:hover{background:#343944}
+.s-btn:focus-visible,.s-tools input:focus-visible{outline:3px solid #ffe14d;outline-offset:2px}
+.s-btn.primary{background:#ffe14d;color:#17191e;border-color:#ffe14d}
+.s-btn.good{background:#1f3b30;border-color:#2f6b52;color:#bff3dc}
+.s-btn.good[aria-pressed="true"]{background:#3ddc97;color:#0d2b1f;border-color:#3ddc97}
+.s-tools .s-btn{font-weight:500;font-size:14px;min-height:40px;padding:10px 14px;background:transparent}
+.s-tools label{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#c9ced8;padding:0 6px;min-height:40px;cursor:pointer}
+.s-tools input{width:18px;height:18px;accent-color:#3ddc97}
+kbd{font:600 11px/1 ui-monospace,"SF Mono",Menlo,monospace;border:1px solid currentColor;border-radius:4px;padding:3px 5px;opacity:.7}
+.s-keys{font-size:13px;color:#8d94a1;text-align:center}
+@media (max-width:560px){.s-btn kbd{display:none}.s-keys{display:none}}
+@media (prefers-reduced-motion:reduce){.s-flip,.s-bar i{transition:none}}
+
+</style>
+</head>
+<body class="study">
+<header class="s-head"><div><p class="s-kicker">Study · 13 cards</p><h1 dir="auto">The cell, in gaps</h1><p class="s-sub" dir="auto">Cloze cards for Biology 101 · Priya and Jonas&#39;s study pair</p></div>
+<div class="s-progress"><p class="s-count" aria-live="polite"></p><div class="s-bar"><i></i></div></div></header>
+<main class="s-main" id="study">
+<div class="s-stage"><div class="s-card" role="button" tabindex="0" aria-label="Card. Press Space to flip."><div class="s-flip"></div></div>
+<div class="s-done" hidden><b>All cards known.</b>Shuffle and go again, or turn off “Skip known cards” to review them all.<br><br><button type="button" class="s-btn primary" data-act="reset">Start again</button></div></div>
+<nav class="s-controls" aria-label="Study controls"><button type="button" class="s-btn" data-act="prev">← Prev</button><button type="button" class="s-btn primary" data-act="flip">Flip <kbd>Space</kbd></button><button type="button" class="s-btn good" data-act="known" aria-pressed="false">Known <kbd>K</kbd></button><button type="button" class="s-btn" data-act="next">Next →</button></nav>
+<div class="s-tools"><button type="button" class="s-btn" data-act="shuffle">Shuffle <kbd>S</kbd></button><label><input type="checkbox" data-act="skip" checked> Skip known cards</label><button type="button" class="s-btn" data-act="reset">Reset progress</button></div>
+<p class="s-keys">Space flips · ← → move · K marks known · S shuffles · progress stays in this browser</p>
+</main>
+<template id="deck">
+<div class="s-pair" data-n="1"><div class="face face-front theme-index is-cloze" data-i="1" data-side="front" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">organelles</span></span><span class="face-num">1</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The <span class="cloze-gap">[…]</span> makes most of the cell&#39;s ATP.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="1" data-side="back" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">1</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The <mark class="cloze">mitochondrion</mark> makes most of the cell&#39;s ATP.</p></div></div></div></div>
+<div class="s-pair" data-n="2"><div class="face face-front theme-index is-cloze" data-i="2" data-side="front" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">organelles</span></span><span class="face-num">2</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The mitochondrion makes most of the cell&#39;s <span class="cloze-gap">[…]</span>.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="2" data-side="back" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">2</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The mitochondrion makes most of the cell&#39;s <mark class="cloze">ATP</mark>.</p></div></div></div></div>
+<div class="s-pair" data-n="3"><div class="face face-front theme-index is-cloze" data-i="3" data-side="front" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">organelles</span></span><span class="face-num">3</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto"><span class="cloze-gap">[…]</span> build proteins from amino acids.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="3" data-side="back" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">3</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto"><mark class="cloze">Ribosomes</mark> build proteins from amino acids.</p></div></div></div></div>
+<div class="s-pair" data-n="4"><div class="face face-front theme-index is-cloze" data-i="4" data-side="front" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">organelles</span></span><span class="face-num">4</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Ribosomes build proteins from <span class="cloze-gap">[…]</span>.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="4" data-side="back" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">4</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Ribosomes build proteins from <mark class="cloze">amino acids</mark>.</p></div></div></div></div>
+<div class="s-pair" data-n="5"><div class="face face-front theme-index is-cloze" data-i="5" data-side="front" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">organelles</span></span><span class="face-num">5</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The <span class="cloze-gap">[…]</span> holds the cell&#39;s DNA.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="5" data-side="back" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">5</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The <mark class="cloze">nucleus</mark> holds the cell&#39;s DNA.</p></div></div></div></div>
+<div class="s-pair" data-n="6"><div class="face face-front theme-index is-cloze" data-i="6" data-side="front" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">organelles</span></span><span class="face-num">6</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The nucleus holds the cell&#39;s <span class="cloze-gap">[…]</span>.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="6" data-side="back" style="--tag:#e2471f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">6</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">The nucleus holds the cell&#39;s <mark class="cloze">DNA</mark>.</p></div></div></div></div>
+<div class="s-pair" data-n="7"><div class="face face-front theme-index is-cloze" data-i="7" data-side="front" style="--tag:#1f4fd1;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">plants</span></span><span class="face-num">7</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Plant cells have a cell wall made of <span class="cloze-gap">[a sugar polymer]</span>.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="7" data-side="back" style="--tag:#1f4fd1;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">7</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Plant cells have a cell wall made of <mark class="cloze">cellulose</mark>.</p></div></div></div></div>
+<div class="s-pair" data-n="8"><div class="face face-front theme-index is-cloze" data-i="8" data-side="front" style="--tag:#1f4fd1;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">plants</span></span><span class="face-num">8</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Photosynthesis happens in the <span class="cloze-gap">[…]</span>.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="8" data-side="back" style="--tag:#1f4fd1;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">8</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Photosynthesis happens in the <mark class="cloze">chloroplasts</mark>.</p><p class="face-note" dir="auto">They hold chlorophyll, which absorbs light.</p></div></div></div></div>
+<div class="s-pair" data-n="9"><div class="face face-front theme-index is-cloze" data-i="9" data-side="front" style="--tag:#1f4fd1;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">plants</span></span><span class="face-num">9</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + <span class="cloze-gap">[…]</span></p></div></div></div><div class="face face-back theme-index is-cloze" data-i="9" data-side="back" style="--tag:#1f4fd1;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">9</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + <mark class="cloze">6O<sub>2</sub></mark></p><p class="face-note" dir="auto">The word equation: carbon dioxide + water → glucose + oxygen.</p></div></div></div></div>
+<div class="s-pair" data-n="10"><div class="face face-front theme-index is-cloze" data-i="10" data-side="front" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">transport</span></span><span class="face-num">10</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Water moves across a membrane by <span class="cloze-gap">[…]</span>, from a dilute solution to a more concentrated one.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="10" data-side="back" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">10</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Water moves across a membrane by <mark class="cloze">osmosis</mark>, from a dilute solution to a more concentrated one.</p></div></div></div></div>
+<div class="s-pair" data-n="11"><div class="face face-front theme-index is-cloze" data-i="11" data-side="front" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">transport</span></span><span class="face-num">11</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Water moves across a membrane by osmosis, from a <span class="cloze-gap">[high or low water?]</span> solution to a more concentrated one.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="11" data-side="back" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">11</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Water moves across a membrane by osmosis, from a <mark class="cloze">dilute</mark> solution to a more concentrated one.</p></div></div></div></div>
+<div class="s-pair" data-n="12"><div class="face face-front theme-index is-cloze" data-i="12" data-side="front" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">transport</span></span><span class="face-num">12</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Diffusion is the net movement of particles from a <span class="cloze-gap">[…]</span> to a lower concentration.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="12" data-side="back" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">12</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Diffusion is the net movement of particles from a <mark class="cloze">higher</mark> to a lower concentration.</p></div></div></div></div>
+<div class="s-pair" data-n="13"><div class="face face-front theme-index is-cloze" data-i="13" data-side="front" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-tags"><span class="face-tag" dir="auto">transport</span></span><span class="face-num">13</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Diffusion is the net movement of particles from a higher to a <span class="cloze-gap">[…]</span> concentration.</p></div></div></div><div class="face face-back theme-index is-cloze" data-i="13" data-side="back" style="--tag:#0d8a5f;--tag-ink:#ffffff"><div class="face-top"><span class="face-ref"></span><span class="face-num">13</span></div><div class="face-body"><div class="face-fit" dir="ltr"><p class="face-text" dir="auto">Diffusion is the net movement of particles from a higher to a <mark class="cloze">lower</mark> concentration.</p></div></div></div></div>
+</template>
+<script>(function(){var MAX=1.3,MIN=0.5;function over(b,c){return c.scrollHeight>b.clientHeight+1||c.scrollWidth>b.clientWidth+1}
+function fitFace(f){var b=f.querySelector('.face-body'),c=f.querySelector('.face-fit');if(!b||!c)return true;var s=MAX;f.style.setProperty('--scale',String(s));while(over(b,c)&&s>MIN){s=Math.round((s-0.04)*100)/100;f.style.setProperty('--scale',String(s));}f.setAttribute('data-scale',String(s));return !over(b,c);}
+function fit(root){var bad=0;(root||document).querySelectorAll('.face').forEach(function(f){if(!fitFace(f))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+window.flashcardFit=fit;fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fit()});addEventListener('load',function(){fit()});addEventListener('beforeprint',function(){fit()});
+var p=document.querySelector('[data-print]');if(p)p.addEventListener('click',function(){print()});})();
+(function(){
+var KEY="flashcard-md:1o226c5";var tpl=document.getElementById('deck');var pairs=[].slice.call(tpl.content.querySelectorAll('.s-pair'));
+var N=pairs.length;var all=pairs.map(function(p){return Number(p.getAttribute('data-n'))});
+var st={order:all.slice(),known:[],pos:0,skip:true};
+try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&Array.isArray(saved.order)&&saved.order.length===N){st=saved}}catch(e){}
+var known=new Set(st.known);var flip=document.querySelector('.s-flip');var card=document.querySelector('.s-card');var done=document.querySelector('.s-done');
+var count=document.querySelector('.s-count');var bar=document.querySelector('.s-bar i');var kb=document.querySelector('[data-act=known]');var skip=document.querySelector('[data-act=skip]');
+skip.checked=st.skip!==false;
+function save(){st.known=[].slice.call(known);st.skip=skip.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function list(){return skip.checked?st.order.filter(function(n){return !known.has(n)}):st.order}
+function zoom(){var cw=flip.offsetWidth||1,ch=flip.offsetHeight||1;var z=Math.min((Math.min(innerWidth-32,820))/cw,(innerHeight*0.56)/ch,2.6);card.style.setProperty('--z',String(Math.max(0.4,z)))}
+function show(){var l=list();if(st.pos>=l.length)st.pos=Math.max(0,l.length-1);
+ count.textContent=l.length?('Card '+(st.pos+1)+' of '+l.length+' · '+known.size+' of '+N+' known'):(known.size+' of '+N+' known');
+ bar.style.width=(N?known.size/N*100:0)+'%';
+ if(!l.length){card.hidden=true;done.hidden=false;kb.disabled=true;return}
+ card.hidden=false;done.hidden=true;kb.disabled=false;var n=l[st.pos];
+ var src=pairs[all.indexOf(n)];flip.classList.add('no-anim');flip.classList.remove('is-flipped');flip.innerHTML='';
+ [].forEach.call(src.children,function(f){flip.appendChild(f.cloneNode(true))});
+ if(known.has(n)){var b=document.createElement('span');b.className='s-known-badge';b.textContent='Known';flip.appendChild(b)}
+ kb.setAttribute('aria-pressed',known.has(n)?'true':'false');card.setAttribute('aria-label','Card '+n+', front. Press Space to flip.');
+ zoom();if(window.flashcardFit)window.flashcardFit(flip);flip.offsetWidth;flip.classList.remove('no-anim');save()}
+function turn(){if(card.hidden)return;var on=flip.classList.toggle('is-flipped');card.setAttribute('aria-label','Card, '+(on?'back':'front')+'. Press Space to flip.')}
+function move(d){var l=list();if(!l.length)return;st.pos=(st.pos+d+l.length)%l.length;show()}
+function mark(){var l=list();if(!l.length)return;var n=l[st.pos];if(known.has(n))known.delete(n);else{known.add(n);if(!skip.checked)st.pos=(st.pos+1)%l.length}show()}
+function shuffle(){var o=st.order;for(var i=o.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=o[i];o[i]=o[j];o[j]=t}st.pos=0;show()}
+function reset(){known.clear();st.order=all.slice();st.pos=0;show()}
+var acts={prev:function(){move(-1)},next:function(){move(1)},flip:turn,known:mark,shuffle:shuffle,reset:reset};
+document.addEventListener('click',function(e){var b=e.target.closest('[data-act]');if(b&&acts[b.getAttribute('data-act')]){acts[b.getAttribute('data-act')]();if(e.detail)b.blur()}});
+card.addEventListener('click',turn);skip.addEventListener('change',function(){st.pos=0;show()});
+document.addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;var k=e.key;
+ if(t&&t.tagName==='INPUT'&&k===' ')return;
+ if(k===' '||k==='ArrowUp'||k==='ArrowDown'||(k==='Enter'&&t===card)){e.preventDefault();turn()}
+ else if(k==='ArrowRight'){e.preventDefault();move(1)}else if(k==='ArrowLeft'){e.preventDefault();move(-1)}
+ else if(k==='k'||k==='K'){mark()}else if(k==='s'||k==='S'){shuffle()}});
+addEventListener('resize',zoom);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(window.flashcardFit)window.flashcardFit(flip)});
+show();})();</script>
+</body>
+</html>

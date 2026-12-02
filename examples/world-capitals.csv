@@ -1,0 +1,26 @@
+# title: World capitals
+# subtitle: Twenty capitals, five regions · the Thursday quiz team at the Larkspur
+# theme: tagged
+# size: business
+# per: 10
+front,back,tags,hint
+Portugal,Lisbon,Europe,
+Norway,Oslo,Europe,
+Poland,Warsaw,Europe,
+Hungary,Budapest,Europe,on the Danube
+Kenya,Nairobi,Africa,
+Ghana,Accra,Africa,
+Morocco,Rabat,Africa,not Casablanca
+Senegal,Dakar,Africa,
+Japan,Tokyo,Asia,
+Vietnam,Hanoi,Asia,
+Kazakhstan,Astana,Asia,
+Mongolia,Ulaanbaatar,Asia,
+Canada,Ottawa,Americas,not Toronto
+Peru,Lima,Americas,
+Chile,Santiago,Americas,
+Colombia,Bogotá,Americas,
+Australia,Canberra,Oceania,not Sydney
+New Zealand,Wellington,Oceania,
+Fiji,Suva,Oceania,
+Samoa,Apia,Oceania,

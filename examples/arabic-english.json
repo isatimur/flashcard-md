@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "Arabic for travellers",
+  "subtitle": "English on the front, Arabic on the back · Samira's evening course",
+  "theme": "tagged",
+  "size": "a7",
+  "lang": "en",
+  "cards": [
+    { "front": "Hello", "back": "مرحبا", "note": "marḥaban", "tags": ["greetings"] },
+    { "front": "Good morning", "back": "صباح الخير", "note": "ṣabāḥ al-khayr", "tags": ["greetings"] },
+    { "front": "Thank you", "back": "شكرا", "note": "shukran", "tags": ["greetings"] },
+    { "front": "Goodbye", "back": "مع السلامة", "note": "maʿa as-salāma", "tags": ["greetings"] },
+    { "front": "Yes", "back": "نعم", "note": "naʿam", "tags": ["basics"] },
+    { "front": "No", "back": "لا", "note": "lā", "tags": ["basics"] },
+    { "front": "How much?", "back": "بكم؟", "note": "bikam?", "tags": ["basics"] },
+    { "front": "Water", "back": "ماء", "note": "māʾ", "tags": ["food"] },
+    { "front": "Bread", "back": "خبز", "note": "khubz", "tags": ["food"] },
+    { "front": "Coffee", "back": "قهوة", "note": "qahwa", "tags": ["food"] },
+    { "front": "Where is the station?", "back": "أين المحطة؟", "note": "ayna al-maḥaṭṭa?", "tags": ["travel"] },
+    { "front": "Airport", "back": "مطار", "note": "maṭār", "tags": ["travel"] }
+  ]
+}

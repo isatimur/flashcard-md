@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "Chemistry basics",
+  "subtitle": "Year 10 revision, Room 4B, Mr Adeyemi",
+  "theme": "chalk",
+  "size": "3x5",
+  "lang": "en",
+  "cards": [
+    { "front": "H_2O", "back": "Water", "note": "Two hydrogen atoms, one oxygen atom.", "tags": ["formulas"] },
+    { "front": "CO_2", "back": "Carbon dioxide", "tags": ["formulas"] },
+    { "front": "NaCl", "back": "Sodium chloride", "note": "Table salt.", "tags": ["formulas"] },
+    { "front": "H_2SO_4", "back": "Sulfuric acid", "tags": ["formulas"] },
+    { "front": "SO_4^2-", "back": "The sulfate ion", "note": "Charge 2−.", "tags": ["ions"] },
+    { "front": "NH_4^{+}", "back": "The ammonium ion", "tags": ["ions"] },
+    { "front": "Fe^3+", "back": "The iron(III) ion", "hint": "Roman numerals give the charge", "tags": ["ions"] },
+    { "front": "Avogadro's constant", "back": "6.022 × 10^23 per mole", "note": "The number of particles in one mole.", "tags": ["constants"] },
+    { "front": "What does pH 7 mean?", "back": "Neutral", "note": "Below 7 is acidic. Above 7 is alkaline.", "tags": ["acids"] },
+    { "front": "Acid + metal →", "back": "Salt + hydrogen", "hint": "The gas gives a squeaky pop", "tags": ["reactions"] },
+    { "front": "CH_4 + 2O_2 →", "back": "CO_2 + 2H_2O", "note": "Methane burns in oxygen.", "tags": ["reactions"] },
+    { "front": "Relative atomic mass of carbon-12", "back": "12, exactly", "note": "Every other atom is measured against it.", "tags": ["constants"] }
+  ]
+}

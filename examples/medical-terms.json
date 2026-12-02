@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "Medical terms: roots and signs",
+  "subtitle": "First-year nursing, Halden College study group",
+  "theme": "kanso",
+  "size": "3x5",
+  "lang": "en",
+  "cards": [
+    { "front": "cardi-", "back": "heart", "note": "cardiology, cardiac", "tags": ["roots"] },
+    { "front": "hepat-", "back": "liver", "note": "hepatitis, hepatic", "tags": ["roots"] },
+    { "front": "nephr-", "back": "kidney", "note": "nephrology, nephron", "tags": ["roots"] },
+    { "front": "-itis", "back": "inflammation", "note": "tonsillitis, arthritis", "tags": ["suffixes"] },
+    { "front": "-ectomy", "back": "surgical removal", "note": "appendectomy", "tags": ["suffixes"] },
+    { "front": "brady-", "back": "slow", "note": "bradycardia: a slow heart rate", "tags": ["prefixes"] },
+    { "front": "tachy-", "back": "fast", "note": "tachycardia: a fast heart rate", "tags": ["prefixes"] },
+    { "front": "dyspnoea", "back": "difficult or laboured breathing", "hint": "dys- + pnoea", "tags": ["signs"] },
+    { "front": "cyanosis", "back": "a blue tint to the skin or lips", "note": "A sign of low oxygen in the blood.", "tags": ["signs"] },
+    { "front": "oedema", "back": "swelling from fluid in the tissues", "tags": ["signs"] }
+  ]
+}

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards · Turn your notes into double-sided study cards you print, cut and learn from.</title>
+<meta name="description" content="Turn your notes into double-sided study cards you print, cut and learn from. An open-source agent skill and zero-dependency Node CLI: print sheets with correct duplex backs, a study page, and Anki export.">
+<link rel="canonical" href="https://isatimur.github.io/flashcard-md/">
+<meta name="theme-color" content="#164536">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flashcards">
+<meta property="og:description" content="Turn your notes into double-sided study cards you print, cut and learn from.">
+<meta property="og:url" content="https://isatimur.github.io/flashcard-md/">
+<meta property="og:image" content="https://isatimur.github.io/flashcard-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Flashcards: real cards in five themes on a green cutting mat.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;family=JetBrains+Mono:wght@500;600;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="mat">
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="flashcard-md home"><img src="favicon.svg" width="28" height="28" alt="">flashcard-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/flashcard-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Flashcards · open-source agent skill</p>
+      <h1 id="hero-title">Notes in. <em>Cards</em> out.</h1>
+      <p class="lede">Turn your notes into double-sided study cards you print, cut and learn from. The backs line up with the fronts, on any printer that prints both sides.</p>
+      <div class="cta">
+        <a class="btn" href="#install">Install the skill</a>
+        <a class="btn btn-quiet" href="examples/world-capitals.html">Open a print sheet</a>
+      </div>
+      <p class="one-liner"><code>npx skills add isatimur/flashcard-md</code></p>
+    </div>
+    <div class="desk">
+      <a class="d1" href="examples/portuguese-market.html"><img src="shots/index-back.jpg" width="960" height="576" alt="Index card theme, back: 'the apple' handwritten in blue ink on pale ruled lines, 'a maçã' in the corner"></a>
+      <a class="d2" href="examples/japanese-kitchen.html"><img src="shots/kanso-front.jpg" width="560" height="794" alt="Minimal Japanese theme, front: the word 包丁 in large mincho type with a red number seal"></a>
+      <a class="d3" href="examples/chemistry-basics.html"><img src="shots/chalk-front.jpg" width="960" height="576" alt="Chalkboard theme, front: H2SO4 in chalk letters with yellow subscripts"></a>
+      <a class="d4" href="examples/world-capitals.html"><span class="crop" aria-hidden="true"><i></i><i></i><i></i><i></i></span><img src="shots/tagged-front.jpg" width="672" height="384" alt="Bold colour-coded theme, front: 'Hungary' in heavy white type on vermilion, tagged Europe"></a>
+    </div>
+  </div>
+</section>
+<div class="ruler" aria-hidden="true"></div>
+</div>
+
+<main id="main">
+  <section class="pitch" aria-label="In one sentence">
+    <div class="wrap">
+      <p>Give your agent a list of questions and answers. It gives you <mark>sheets to print, cut and study</mark>, a study page for your phone, and a file for Anki.</p>
+    </div>
+  </section>
+
+  <section id="how" class="sec" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 id="how-title">Three steps, one pair of scissors</h2>
+      <ol class="steps">
+        <li>
+          <h3>Write your notes</h3>
+          <p>Plain lines are enough. A JSON deck, a CSV file or a Markdown list all work.</p>
+<pre><code>Q: o queijo
+A: the cheese
+
+o pão | the bread
+a laranja | the orange
+
+The {{c1::nucleus}} holds the DNA.</code></pre>
+        </li>
+        <li>
+          <h3>Pick a theme, then print</h3>
+          <p>The agent shows your first card in three themes. You pick one. It renders the sheets with cut marks.</p>
+          <a class="shot" href="examples/world-capitals.html"><img src="shots/sheet-front.jpg" width="1588" height="2246" loading="lazy" alt="A full A4 sheet of ten business-size cards in the bold theme: orange for Europe, blue for Africa, green for Asia, with cut marks at every edge"></a>
+        </li>
+        <li>
+          <h3>Cut, then learn</h3>
+          <p>Print both sides, cut on the marks, and you hold a deck. Or study on screen with the same cards.</p>
+          <a class="shot" href="examples/japanese-kitchen-study.html"><img src="shots/study.jpg" width="2200" height="1520" loading="lazy" alt="The study page: one card on a dark background, flipped to show 'chopsticks', with Prev, Flip, Known and Next buttons"></a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="duplex-title">
+    <div class="wrap">
+      <p class="kicker">Double-sided printing</p>
+      <h2 id="duplex-title">The back of each card lands behind its front</h2>
+      <div class="duplex">
+        <figure>
+          <a href="examples/world-capitals.html"><img src="shots/sheet-front.jpg" width="1588" height="2246" loading="lazy" alt="Page 1, the fronts: Portugal and Norway in the top row, Japan and Vietnam in the bottom row"></a>
+          <figcaption><b>Page 1</b> · fronts</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/world-capitals.html"><img src="shots/sheet-back.jpg" width="1588" height="2248" loading="lazy" alt="Page 2, the backs: the rows run in mirror order, so Lisbon and Oslo sit in the bottom row and Tokyo and Hanoi in the top row"></a>
+          <figcaption><b>Page 2</b> · backs, mirrored for a long-edge flip</figcaption>
+        </figure>
+        <div class="copy">
+          <p>When a printer turns the sheet over, everything on the back swaps sides. flashcard-md mirrors the back page to match, so <strong>Lisbon prints behind Portugal</strong>.</p>
+          <p>Tell it which edge your printer flips on: <strong>long</strong> (most printers) or <strong>short</strong>. The tests check both, for every size and paper.</p>
+          <p>No duplex printer? Use the <strong>fold</strong> layout: print one side, fold the sheet in half, and cut.</p>
+          <a href="examples/chemistry-basics-fold.html">Open a fold sheet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="sec" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="kicker">Five themes</p>
+      <h2 id="themes-title">Each theme is its own kind of card</h2>
+      <p class="section-lede">Every picture here is real output from the engine. Hover over a card, or tap it, to turn it over.</p>
+      <div class="gallery">
+        <figure class="wide">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Turn over the index card"><span class="flip-inner"><img src="shots/index-front.jpg" width="960" height="576" loading="lazy" alt="Index card, front: 'a maçã' typed in bold Courier under a red rule, with a hint"><img src="shots/index-back.jpg" width="960" height="576" loading="lazy" alt="Index card, back: 'the apple' handwritten on blue lines"></span></button>
+          <figcaption class="label"><b>index</b><span>Index card classic</span></figcaption>
+          <figcaption>Typed question, handwritten answer, one red rule.</figcaption>
+        </figure>
+        <figure class="wide">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Turn over the chalkboard card"><span class="flip-inner"><img src="shots/chalk-front.jpg" width="960" height="576" loading="lazy" alt="Chalkboard, front: H2SO4 in chalk letters on dark slate"><img src="shots/chalk-back.jpg" width="960" height="576" loading="lazy" alt="Chalkboard, back: 'Sulfuric acid' in handwritten chalk"></span></button>
+          <figcaption class="label"><b>chalk</b><span>Chalkboard</span></figcaption>
+          <figcaption>Lettered chalk on slate, coloured chalk for formulas.</figcaption>
+        </figure>
+        <figure>
+          <button class="flip" type="button" aria-pressed="false" aria-label="Turn over the bold colour-coded card"><span class="flip-inner"><img src="shots/tagged-front.jpg" width="672" height="384" loading="lazy" alt="Bold colour-coded, front: 'Hungary' in heavy white type on vermilion"><img src="shots/tagged-back.jpg" width="672" height="384" loading="lazy" alt="Bold colour-coded, back: 'Budapest' in black with a vermilion edge"></span></button>
+          <figcaption class="label"><b>tagged</b><span>Bold colour-coded</span></figcaption>
+          <figcaption>One colour per tag. Sort a pile at a glance.</figcaption>
+        </figure>
+        <figure>
+          <button class="flip" type="button" aria-pressed="false" aria-label="Turn over the minimal Japanese card"><span class="flip-inner"><img src="shots/kanso-front.jpg" width="560" height="794" loading="lazy" alt="Minimal Japanese, front: 包丁 in large mincho type"><img src="shots/kanso-back.jpg" width="560" height="796" loading="lazy" alt="Minimal Japanese, back: 'kitchen knife' with the reading in kana"></span></button>
+          <figcaption class="label"><b>kanso</b><span>Minimal Japanese study</span></figcaption>
+          <figcaption>Open space, a mincho prompt, a red seal.</figcaption>
+        </figure>
+        <figure>
+          <button class="flip" type="button" aria-pressed="false" aria-label="Turn over the picture card"><span class="flip-inner"><img src="shots/picture-front.jpg" width="560" height="794" loading="lazy" alt="Kids' picture card, front: a smiling cow in a thick orange frame"><img src="shots/picture-back.jpg" width="560" height="796" loading="lazy" alt="Kids' picture card, back: the word 'cow' in big round letters"></span></button>
+          <figcaption class="label"><b>picture</b><span>Kids' picture cards</span></figcaption>
+          <figcaption>Big pictures, chunky frames, round letters.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="what-title">
+    <div class="wrap">
+      <p class="kicker">What you get</p>
+      <h2 id="what-title">Small cards, carefully made</h2>
+      <ul class="facts">
+        <li><b>Three card sizes</b>3 × 5 in index cards, A7, and business cards at 8 or 10 per sheet. A4 or US Letter paper.</li>
+        <li><b>Correct backs</b>Long-edge and short-edge duplex, or a fold-in-half sheet for one-sided printers.</li>
+        <li><b>Cloze cards</b><code>{{c1::word}}</code> leaves a blank on the front and highlights the word on the back.</li>
+        <li><b>Pictures and hints</b>A picture from a URL or a file, a hint on the front, a note under the answer.</li>
+        <li><b>Any script</b>Arabic runs right to left. Japanese, Cyrillic and accents get the right fonts. All text is escaped.</li>
+        <li><b>Anki export</b>A tab-separated file Anki imports as Basic and Cloze notes, with tags. H_2O and x^2 work too.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="mat study-band" aria-labelledby="study-title">
+    <div class="wrap study-grid">
+      <div>
+        <p class="kicker">Study mode</p>
+        <h2 id="study-title">The same deck, on any screen</h2>
+        <p class="lede">One HTML file. No account, no app. Your progress stays in your browser.</p>
+        <ul class="keys">
+          <li><kbd>Space</kbd>turns the card over</li>
+          <li><kbd>← →</kbd>move between cards</li>
+          <li><kbd>K</kbd>marks a card as known</li>
+          <li><kbd>S</kbd>shuffles the deck</li>
+        </ul>
+        <a class="btn" href="examples/japanese-kitchen-study.html">Try the study page</a>
+      </div>
+      <a class="screen" href="examples/arabic-english-study.html"><img src="shots/study.jpg" width="2200" height="1520" loading="lazy" alt="The study page for 'Japanese in the kitchen': card 2 of 12 turned over to show 'chopsticks'"></a>
+    </div>
+  </section>
+
+  <section id="install" class="sec" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="kicker">Install</p>
+      <h2 id="install-title">Add it to your agent</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/flashcard-md
+/plugin install flashcard-md@flashcard-md</code></pre>
+          <p>Then ask: “Make flashcards from my notes.”</p>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/flashcard-md</code></pre>
+          <p>Cursor, Codex and other agents that read skills.</p>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx flashcard-md render notes.md
+npx flashcard-md study notes.md
+npx flashcard-md anki notes.md</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="sec" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="kicker">Examples</p>
+      <h2 id="examples-title">Eight decks to open and print</h2>
+      <p class="section-lede">The people and classes are made up. Each deck has print sheets, a study page and an Anki file.</p>
+      <ul class="decks">
+        <li><h3>Portuguese at the market</h3><span class="theme">index · 3 × 5</span><p>Food, phrases and numbers, written as a Markdown list.</p><div class="links"><a href="examples/portuguese-market.html">Print sheets</a><a href="examples/portuguese-market-study.html">Study</a><a href="examples/portuguese-market.tsv">Anki</a></div></li>
+        <li><h3>World capitals</h3><span class="theme">tagged · business</span><p>Twenty capitals in five regions, from a CSV file. Ten per sheet.</p><div class="links"><a href="examples/world-capitals.html">Print sheets</a><a href="examples/world-capitals-study.html">Study</a><a href="examples/world-capitals.tsv">Anki</a></div></li>
+        <li><h3>Chemistry basics</h3><span class="theme">chalk · 3 × 5</span><p>Formulas with subscripts, for Year 10 revision.</p><div class="links"><a href="examples/chemistry-basics.html">Print sheets</a><a href="examples/chemistry-basics-fold.html">Fold sheet</a><a href="examples/chemistry-basics-study.html">Study</a><a href="examples/chemistry-basics.tsv">Anki</a></div></li>
+        <li><h3>Medical terms: roots and signs</h3><span class="theme">kanso · 3 × 5</span><p>Word roots and their meanings, for a first-year nursing group.</p><div class="links"><a href="examples/medical-terms.html">Print sheets</a><a href="examples/medical-terms-study.html">Study</a><a href="examples/medical-terms.tsv">Anki</a></div></li>
+        <li><h3>Who am I? Animal cards</h3><span class="theme">picture · A7</span><p>Big pictures for children aged 3 to 5.</p><div class="links"><a href="examples/kids-animals.html">Print sheets</a><a href="examples/kids-animals-study.html">Study</a><a href="examples/kids-animals.tsv">Anki</a></div></li>
+        <li><h3 lang="en">Arabic for travellers</h3><span class="theme">tagged · A7</span><p>English on the front, Arabic on the back, right to left.</p><div class="links"><a href="examples/arabic-english.html">Print sheets</a><a href="examples/arabic-english-study.html">Study</a><a href="examples/arabic-english.tsv">Anki</a></div></li>
+        <li><h3>Japanese in the kitchen</h3><span class="theme">kanso · A7</span><p>Kitchen words with their readings.</p><div class="links"><a href="examples/japanese-kitchen.html">Print sheets</a><a href="examples/japanese-kitchen-study.html">Study</a><a href="examples/japanese-kitchen.tsv">Anki</a></div></li>
+        <li><h3>The cell, in gaps</h3><span class="theme">index · business</span><p>Cloze cards: eight notes become thirteen cards. Eight per sheet.</p><div class="links"><a href="examples/cell-biology-cloze.html">Print sheets</a><a href="examples/cell-biology-cloze-study.html">Study</a><a href="examples/cell-biology-cloze.tsv">Anki</a></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="mat foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><img src="favicon.svg" width="28" height="28" alt="">flashcard-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/flashcard-md">Source on GitHub</a>.</p>
+    <p class="more">More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.flip').forEach(function (b) {
+  b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); });
+});
+</script>
+</body>
+</html>

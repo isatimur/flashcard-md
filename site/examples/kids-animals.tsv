@@ -1,0 +1,13 @@
+#separator:tab
+#html:true
+#notetype column:1
+#deck:Who am I? Animal cards
+#tags column:4
+Basic	<img src="img/cow.svg" alt="A smiling cow with black patches">	Cow<br><small>A cow says moo.</small>	farm
+Basic	<img src="img/pig.svg" alt="A round pink pig">	Pig<br><small>A pig says oink.</small>	farm
+Basic	<img src="img/cat.svg" alt="An orange cat with whiskers">	Cat<br><small>A cat says meow.</small>	home
+Basic	<img src="img/owl.svg" alt="A brown owl with big round eyes">	Owl<br><small>An owl says hoo-hoo, at night.</small>	forest
+Basic	<img src="img/frog.svg" alt="A green frog with a wide smile">	Frog<br><small>A frog says ribbit.</small>	pond
+Basic	<img src="img/fish.svg" alt="A blue fish blowing bubbles">	Fish<br><small>A fish swims and blows bubbles.</small>	pond
+Basic	<img src="img/lion.svg" alt="A lion with a big orange mane">	Lion<br><small>A lion says roar!</small>	wild
+Basic	<img src="img/penguin.svg" alt="A penguin with orange feet">	Penguin<br><small>A penguin waddles on the ice.</small>	wild

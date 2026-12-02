@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "The cell, in gaps",
+  "subtitle": "Cloze cards for Biology 101 · Priya and Jonas's study pair",
+  "theme": "index",
+  "size": "business",
+  "per": 8,
+  "lang": "en",
+  "cards": [
+    { "front": "The {{c1::mitochondrion}} makes most of the cell's {{c2::ATP}}.", "tags": ["organelles"] },
+    { "front": "{{c1::Ribosomes}} build proteins from {{c2::amino acids}}.", "tags": ["organelles"] },
+    { "front": "The {{c1::nucleus}} holds the cell's {{c2::DNA}}.", "tags": ["organelles"] },
+    { "front": "Plant cells have a cell wall made of {{c1::cellulose::a sugar polymer}}.", "tags": ["plants"] },
+    { "front": "Photosynthesis happens in the {{c1::chloroplasts}}.", "back": "They hold chlorophyll, which absorbs light.", "tags": ["plants"] },
+    { "front": "6CO_2 + 6H_2O → C_6H_12O_6 + {{c1::6O_2}}", "back": "The word equation: carbon dioxide + water → glucose + oxygen.", "tags": ["plants"] },
+    { "front": "Water moves across a membrane by {{c1::osmosis}}, from a {{c2::dilute::high or low water?}} solution to a more concentrated one.", "tags": ["transport"] },
+    { "front": "Diffusion is the net movement of particles from a {{c1::higher}} to a {{c2::lower}} concentration.", "tags": ["transport"] }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Flashcards",
+      "description": "Turn your notes into double-sided study cards you print, cut and learn from.",
+      "skills": ["flashcard-md"]
+    }
+  ]
+}

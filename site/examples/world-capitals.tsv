@@ -1,0 +1,25 @@
+#separator:tab
+#html:true
+#notetype column:1
+#deck:World capitals
+#tags column:4
+Basic	Portugal	Lisbon	Europe
+Basic	Norway	Oslo	Europe
+Basic	Poland	Warsaw	Europe
+Basic	Hungary<br><small>on the Danube</small>	Budapest	Europe
+Basic	Kenya	Nairobi	Africa
+Basic	Ghana	Accra	Africa
+Basic	Morocco<br><small>not Casablanca</small>	Rabat	Africa
+Basic	Senegal	Dakar	Africa
+Basic	Japan	Tokyo	Asia
+Basic	Vietnam	Hanoi	Asia
+Basic	Kazakhstan	Astana	Asia
+Basic	Mongolia	Ulaanbaatar	Asia
+Basic	Canada<br><small>not Toronto</small>	Ottawa	Americas
+Basic	Peru	Lima	Americas
+Basic	Chile	Santiago	Americas
+Basic	Colombia	Bogotá	Americas
+Basic	Australia<br><small>not Sydney</small>	Canberra	Oceania
+Basic	New Zealand	Wellington	Oceania
+Basic	Fiji	Suva	Oceania
+Basic	Samoa	Apia	Oceania

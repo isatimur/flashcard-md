@@ -1,0 +1,17 @@
+#separator:tab
+#html:true
+#notetype column:1
+#deck:Arabic for travellers
+#tags column:4
+Basic	Hello	مرحبا<br><small>marḥaban</small>	greetings
+Basic	Good morning	صباح الخير<br><small>ṣabāḥ al-khayr</small>	greetings
+Basic	Thank you	شكرا<br><small>shukran</small>	greetings
+Basic	Goodbye	مع السلامة<br><small>maʿa as-salāma</small>	greetings
+Basic	Yes	نعم<br><small>naʿam</small>	basics
+Basic	No	لا<br><small>lā</small>	basics
+Basic	How much?	بكم؟<br><small>bikam?</small>	basics
+Basic	Water	ماء<br><small>māʾ</small>	food
+Basic	Bread	خبز<br><small>khubz</small>	food
+Basic	Coffee	قهوة<br><small>qahwa</small>	food
+Basic	Where is the station?	أين المحطة؟<br><small>ayna al-maḥaṭṭa?</small>	travel
+Basic	Airport	مطار<br><small>maṭār</small>	travel

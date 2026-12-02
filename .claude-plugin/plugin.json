@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "flashcard-md",
+  "displayName": "Flashcards",
+  "version": "0.1.0",
+  "description": "Turn your notes into double-sided study cards you print, cut and learn from. Print sheets with correct duplex backs, a study page and Anki export, in five themes. Install: /plugin marketplace add isatimur/flashcard-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/flashcard-md/",
+  "repository": "https://github.com/isatimur/flashcard-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

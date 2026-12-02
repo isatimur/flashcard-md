@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "Flashcards deck",
+  "description": "A deck of double-sided study cards: a title and a list of cards, each with a front and a back.",
+  "type": "object",
+  "required": ["title", "cards"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The deck name." },
+    "subtitle": { "type": "string", "maxLength": 160, "description": "One line under the title, such as the class or the source." },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag of the page. Arabic, Hebrew, Persian and Urdu set the page right to left. Each card face also sets its own direction from its text."
+    },
+    "theme": { "enum": ["index", "tagged", "kanso", "chalk", "picture"], "default": "index" },
+    "size": { "enum": ["3x5", "a7", "business"], "default": "3x5", "description": "Card size: 3 x 5 in index card, A7 (74 x 105 mm) or business card (3.5 x 2 in)." },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "duplex": { "enum": ["long", "short"], "default": "long", "description": "The edge the printer flips the sheet on. Backs are mirrored to match." },
+    "layout": { "enum": ["duplex", "fold"], "default": "duplex", "description": "duplex: fronts and backs on two sides of the sheet. fold: one side, fold in half." },
+    "per": { "enum": [8, 10], "default": 10, "description": "Cards per sheet. Only with \"size\": \"business\"." },
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "front": { "type": "string", "maxLength": 400, "description": "The prompt. A cloze such as {{c1::word}} or {{c1::word::hint}} hides the word on the front and highlights it on the back; each number makes one card." },
+          "back": { "type": "string", "maxLength": 600, "description": "The answer. Required unless the front has a cloze; on a cloze card it is an extra note." },
+          "hint": { "type": "string", "maxLength": 120, "description": "A small hint on the front." },
+          "note": { "type": "string", "maxLength": 400, "description": "A small note under the answer." },
+          "tags": {
+            "type": "array",
+            "maxItems": 8,
+            "items": { "type": "string", "minLength": 1, "maxLength": 32 },
+            "description": "Words that group cards. The first tag picks the card's colour."
+          },
+          "image": {
+            "type": "string",
+            "maxLength": 3000000,
+            "description": "A picture on the front: an https:// URL, a data:image/... URI, or a relative path to a .png, .jpg, .gif, .webp or .svg file."
+          },
+          "alt": { "type": "string", "maxLength": 200, "description": "A few words that say what the image shows." }
+        }
+      }
+    }
+  }
+}

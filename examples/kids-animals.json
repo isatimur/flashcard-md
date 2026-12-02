@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/flashcard-md/main/schema/flashcard-md.schema.json",
+  "title": "Who am I? Animal cards",
+  "subtitle": "For Nell and Tobias, ages 3 to 5",
+  "theme": "picture",
+  "size": "a7",
+  "lang": "en",
+  "cards": [
+    { "image": "img/cow.svg", "alt": "A smiling cow with black patches", "back": "Cow", "note": "A cow says moo.", "tags": ["farm"] },
+    { "image": "img/pig.svg", "alt": "A round pink pig", "back": "Pig", "note": "A pig says oink.", "tags": ["farm"] },
+    { "image": "img/cat.svg", "alt": "An orange cat with whiskers", "back": "Cat", "note": "A cat says meow.", "tags": ["home"] },
+    { "image": "img/owl.svg", "alt": "A brown owl with big round eyes", "back": "Owl", "note": "An owl says hoo-hoo, at night.", "tags": ["forest"] },
+    { "image": "img/frog.svg", "alt": "A green frog with a wide smile", "back": "Frog", "note": "A frog says ribbit.", "tags": ["pond"] },
+    { "image": "img/fish.svg", "alt": "A blue fish blowing bubbles", "back": "Fish", "note": "A fish swims and blows bubbles.", "tags": ["pond"] },
+    { "image": "img/lion.svg", "alt": "A lion with a big orange mane", "back": "Lion", "note": "A lion says roar!", "tags": ["wild"] },
+    { "image": "img/penguin.svg", "alt": "A penguin with orange feet", "back": "Penguin", "note": "A penguin waddles on the ice.", "tags": ["wild"] }
+  ]
+}

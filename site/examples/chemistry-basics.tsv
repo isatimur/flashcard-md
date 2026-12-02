@@ -1,0 +1,17 @@
+#separator:tab
+#html:true
+#notetype column:1
+#deck:Chemistry basics
+#tags column:4
+Basic	H<sub>2</sub>O	Water<br><small>Two hydrogen atoms, one oxygen atom.</small>	formulas
+Basic	CO<sub>2</sub>	Carbon dioxide	formulas
+Basic	NaCl	Sodium chloride<br><small>Table salt.</small>	formulas
+Basic	H<sub>2</sub>SO<sub>4</sub>	Sulfuric acid	formulas
+Basic	SO<sub>4</sub><sup>2-</sup>	The sulfate ion<br><small>Charge 2−.</small>	ions
+Basic	NH<sub>4</sub><sup>+</sup>	The ammonium ion	ions
+Basic	Fe<sup>3+</sup><br><small>Roman numerals give the charge</small>	The iron(III) ion	ions
+Basic	Avogadro&#39;s constant	6.022 × 10<sup>23</sup> per mole<br><small>The number of particles in one mole.</small>	constants
+Basic	What does pH 7 mean?	Neutral<br><small>Below 7 is acidic. Above 7 is alkaline.</small>	acids
+Basic	Acid + metal →<br><small>The gas gives a squeaky pop</small>	Salt + hydrogen	reactions
+Basic	CH<sub>4</sub> + 2O<sub>2</sub> →	CO<sub>2</sub> + 2H<sub>2</sub>O<br><small>Methane burns in oxygen.</small>	reactions
+Basic	Relative atomic mass of carbon-12	12, exactly<br><small>Every other atom is measured against it.</small>	constants
